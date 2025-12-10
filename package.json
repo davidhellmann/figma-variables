@@ -1,0 +1,33 @@
+{
+  "name": "@dynatrace/figma-tokens",
+  "version": "1.0.0",
+  "description": "Design tokens from Figma",
+  "type": "module",
+  "exports": {
+    "./colors.css": "./dist/colors.css",
+    "./tokens.json": "./dist/tokens.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "fetch": "npx tsx src/scripts/fetch.ts",
+    "push": "npx tsx src/scripts/push.ts",
+    "build:css": "npx tsx src/scripts/build-css.ts",
+    "build": "npm run fetch && npm run build:css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://david.hellmann@bitbucket.lab.dynatrace.org/scm/~david.hellmann/figma-variables.git"
+  },
+  "author": "David Hellmann",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
